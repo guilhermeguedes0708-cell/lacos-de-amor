@@ -3,51 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/base.css">
+
     <title>Contato | Laços de Amor</title>
 
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #faf8fc;
-            color: #333;
-        }
-
-        header {
-            background-color: #67408d;
-            color: white;
-            padding: 25px;
-            text-align: center;
-        }
-
-        header h2 {
-            font-size: 28px;
-        }
-
-        nav {
-            margin-top: 15px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
         main {
             max-width: 1000px;
-            margin: 50px auto;
-            padding: 20px;
+            margin: 40px auto;
+            padding: 20px 30px 60px;
         }
 
         .introducao {
@@ -56,7 +21,7 @@
         }
 
         .introducao h1 {
-            color: #67408d;
+            color: #7c3aed;
             font-size: 38px;
             margin-bottom: 20px;
         }
@@ -64,12 +29,12 @@
         .introducao p {
             font-size: 17px;
             line-height: 1.6;
-            color: #666;
+            color: #666666;
         }
 
         .contatos {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 25px;
         }
 
@@ -77,7 +42,7 @@
             background-color: white;
             padding: 30px;
             border-radius: 15px;
-            border: 1px solid #e6dcec;
+            border: 1px solid #e0d4f5;
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
             transition: 0.3s;
             overflow-wrap: anywhere;
@@ -93,19 +58,19 @@
         }
 
         .card h2 {
-            color: #67408d;
+            color: #7c3aed;
             margin-bottom: 10px;
             font-size: 22px;
         }
 
         .card p {
-            color: #666;
+            color: #666666;
             margin-bottom: 12px;
             line-height: 1.5;
         }
 
         .card strong {
-            color: #67408d;
+            color: #7c3aed;
             font-size: 17px;
         }
 
@@ -115,7 +80,7 @@
         }
 
         .mensagem {
-            background-color: #eee5f6;
+            background-color: #f3edfc;
             border-radius: 15px;
             padding: 35px;
             text-align: center;
@@ -123,43 +88,38 @@
         }
 
         .mensagem h2 {
-            color: #67408d;
+            color: #7c3aed;
             margin-bottom: 15px;
+            font-size: 26px;
         }
 
         .mensagem p {
             line-height: 1.6;
         }
 
-        .btn-voltar {
-            display: inline-block;
-            background-color: #67408d;
-            color: white;
-            text-decoration: none;
-            padding: 14px 28px;
-            border-radius: 8px;
-            margin-top: 25px;
-            font-weight: bold;
-            transition: 0.3s;
-        }
-
-        .btn-voltar:hover {
-            background-color: #4e2b70;
+        .mensagem .btn {
+            margin-top: 15px;
         }
 
         .aviso {
             text-align: center;
             font-size: 13px;
-            color: #777;
+            color: #777777;
             margin-top: 25px;
         }
 
-        footer {
-            background-color: #67408d;
-            color: white;
-            text-align: center;
-            padding: 25px;
-            line-height: 1.8;
+        @media (max-width: 900px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 5px;
+            }
         }
 
         @media (max-width: 600px) {
@@ -173,6 +133,11 @@
 
             main {
                 margin: 20px auto;
+                padding: 20px;
+            }
+
+            .mensagem {
+                padding: 25px;
             }
         }
     </style>
@@ -181,11 +146,17 @@
 <body>
 
     <header>
-        <h2>🐾 Laços de Amor</h2>
+        <a href="../index.html" class="logo">
+            🐾 Laços de Amor
+        </a>
 
         <nav>
             <a href="../index.html">Início</a>
             <a href="animais.html">Animais</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="../index.html#voluntariado">Voluntários</a>
+            <a href="contato.html" class="ativo">Contato</a>
+            <a href="../admin/login.html" class="cta">Entrar</a>
         </nav>
     </header>
 
@@ -197,7 +168,7 @@
             <p>
                 Encontrou seu novo companheiro?
                 Entre em contato com a ONG CPDA –
-                Paraíso da Cacau & Cãopanheiros
+                Paraíso da Cacau &amp; Cãopanheiros
                 para saber mais sobre o processo de adoção.
             </p>
         </section>
@@ -262,7 +233,7 @@
                 <h2>Localização</h2>
 
                 <p>
-                    ONG CPDA – Paraíso da Cacau & Cãopanheiros
+                    ONG CPDA – Paraíso da Cacau &amp; Cãopanheiros
                 </p>
 
                 <strong>Joanópolis – São Paulo</strong>
@@ -280,7 +251,7 @@
                 de carinho, cuidado e um lar.
             </p>
 
-            <a href="animais.html" class="btn-voltar">
+            <a href="animais.html" class="btn">
                 ← Voltar para os animais
             </a>
 
@@ -294,7 +265,7 @@
 
     <footer>
         <p>🐾 Laços de Amor</p>
-        <p>ONG CPDA – Paraíso da Cacau & Cãopanheiros</p>
+        <p>ONG CPDA – Paraíso da Cacau &amp; Cãopanheiros</p>
         <p>Desenvolvido por estudantes do IFSP – 2026</p>
     </footer>
 
