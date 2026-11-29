@@ -235,27 +235,106 @@ html {
 #voluntariado {
   scroll-margin-top: 30px;
 }
-/* Personalização do select de administradores */
-#admin-tipo {
-  background-color: #f5f0ff;
-  color: #4c1d95;
-  border: 2px solid #a78bfa;
-  border-radius: 10px;
-  padding: 12px 36px 12px 14px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: border-color 0.2s, box-shadow 0.2s;
+/* ============================================================
+   SELECTS PERSONALIZADOS — Laços de Amor
+   ============================================================ */
+
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    width: 100%;
+    padding: 12px 40px 12px 14px;
+    border: 1px solid #e0d4f5;
+    border-radius: 12px;
+
+    background-color: #ffffff;
+    color: #333333;
+
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%237c3aed' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 18px;
+
+    transition: border-color 0.2s, box-shadow 0.2s;
 }
 
-/* Destaque quando o usuário seleciona o campo */
-#admin-tipo:focus {
-  outline: none;
-  border-color: #7c3aed;
-  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+select:hover {
+    border-color: #7c3aed;
 }
 
-/* Cor das opções, quando suportada pelo navegador */
-#admin-tipo option {
-  background-color: #ffffff;
-  color: #4c1d95;
+select:focus {
+    outline: none;
+    border-color: #7c3aed;
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+}
+
+/* Menu de opções personalizado em navegadores compatíveis */
+
+@supports (appearance: base-select) {
+
+    select,
+    select::picker(select) {
+        appearance: base-select;
+    }
+
+    select {
+        background-image: none;
+        padding: 11px 14px;
+    }
+
+    select::picker-icon {
+        color: #7c3aed;
+        transition: transform 0.2s;
+    }
+
+    select:open::picker-icon {
+        transform: rotate(180deg);
+    }
+
+    select::picker(select) {
+        background-color: #ffffff;
+        border: 1px solid #e0d4f5;
+        border-radius: 12px;
+        padding: 6px;
+        margin-top: 6px;
+        box-shadow: 0 8px 24px rgba(124, 58, 237, 0.12);
+    }
+
+    select option {
+        padding: 12px 14px;
+        border-radius: 8px;
+        color: #333333;
+        background-color: #ffffff;
+        cursor: pointer;
+    }
+
+    select option:hover,
+    select option:focus-visible {
+        background-color: #f3edfc;
+        color: #7c3aed;
+    }
+
+    select option:checked {
+        background-color: #f3edfc;
+        color: #7c3aed;
+        font-weight: bold;
+    }
+
+    select option::checkmark {
+        order: 1;
+        margin-left: auto;
+        color: #7c3aed;
+    }
+
+    select option:disabled {
+        color: #999999;
+        cursor: not-allowed;
+    }
 }

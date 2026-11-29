@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Laços de Amor</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #faf8fc;
+            color: #333;
+        }
+
+        header {
+            background-color: #67408d;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h2 {
+            font-size: 28px;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .introducao {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .introducao h1 {
+            color: #67408d;
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+
+        .introducao p {
+            font-size: 17px;
+            line-height: 1.6;
+            color: #666;
+        }
+
+        .contatos {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #e6dcec;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+            transition: 0.3s;
+            overflow-wrap: anywhere;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card .icone {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .card h2 {
+            color: #67408d;
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        .card p {
+            color: #666;
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+
+        .card strong {
+            color: #67408d;
+            font-size: 17px;
+        }
+
+        .localizacao {
+            grid-column: 1 / -1;
+            text-align: center;
+        }
+
+        .mensagem {
+            background-color: #eee5f6;
+            border-radius: 15px;
+            padding: 35px;
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .mensagem h2 {
+            color: #67408d;
+            margin-bottom: 15px;
+        }
+
+        .mensagem p {
+            line-height: 1.6;
+        }
+
+        .btn-voltar {
+            display: inline-block;
+            background-color: #67408d;
+            color: white;
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 8px;
+            margin-top: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-voltar:hover {
+            background-color: #4e2b70;
+        }
+
+        .aviso {
+            text-align: center;
+            font-size: 13px;
+            color: #777;
+            margin-top: 25px;
+        }
+
+        footer {
+            background-color: #67408d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 600px) {
+            .contatos {
+                grid-template-columns: 1fr;
+            }
+
+            .introducao h1 {
+                font-size: 30px;
+            }
+
+            main {
+                margin: 20px auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>🐾 Laços de Amor</h2>
+
+        <nav>
+            <a href="../index.html">Início</a>
+            <a href="animais.html">Animais</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="introducao">
+            <h1>Entre em contato</h1>
+
+            <p>
+                Encontrou seu novo companheiro?
+                Entre em contato com a ONG CPDA –
+                Paraíso da Cacau & Cãopanheiros
+                para saber mais sobre o processo de adoção.
+            </p>
+        </section>
+
+        <section class="contatos">
+
+            <div class="card">
+                <div class="icone">📞</div>
+
+                <h2>Telefone</h2>
+
+                <p>
+                    Ligue para nossa equipe e tire suas
+                    dúvidas sobre o processo de adoção.
+                </p>
+
+                <strong>(11) 0000-0000</strong>
+            </div>
+
+            <div class="card">
+                <div class="icone">📧</div>
+
+                <h2>E-mail</h2>
+
+                <p>
+                    Envie suas dúvidas, sugestões ou
+                    informações sobre adoção.
+                </p>
+
+                <strong>contato@lacosdeamor.example</strong>
+            </div>
+
+            <div class="card">
+                <div class="icone">💬</div>
+
+                <h2>WhatsApp</h2>
+
+                <p>
+                    Converse com nossa equipe e saiba
+                    mais sobre os animais disponíveis.
+                </p>
+
+                <strong>(11) 90000-0000</strong>
+            </div>
+
+            <div class="card">
+                <div class="icone">📸</div>
+
+                <h2>Instagram</h2>
+
+                <p>
+                    Acompanhe nossas campanhas, eventos
+                    e histórias de adoção.
+                </p>
+
+                <strong>@lacosdeamor_exemplo</strong>
+            </div>
+
+            <div class="card localizacao">
+                <div class="icone">📍</div>
+
+                <h2>Localização</h2>
+
+                <p>
+                    ONG CPDA – Paraíso da Cacau & Cãopanheiros
+                </p>
+
+                <strong>Joanópolis – São Paulo</strong>
+            </div>
+
+        </section>
+
+        <section class="mensagem">
+
+            <h2>Um novo lar muda duas vidas. 💜</h2>
+
+            <p>
+                Adotar é um gesto de amor e responsabilidade.
+                Dê uma nova oportunidade a quem precisa
+                de carinho, cuidado e um lar.
+            </p>
+
+            <a href="animais.html" class="btn-voltar">
+                ← Voltar para os animais
+            </a>
+
+        </section>
+
+        <p class="aviso">
+            Contatos fictícios para demonstração acadêmica.
+        </p>
+
+    </main>
+
+    <footer>
+        <p>🐾 Laços de Amor</p>
+        <p>ONG CPDA – Paraíso da Cacau & Cãopanheiros</p>
+        <p>Desenvolvido por estudantes do IFSP – 2026</p>
+    </footer>
+
+</body>
+</html>
