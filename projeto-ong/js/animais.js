@@ -101,9 +101,8 @@ async function carregarAnimaisPublicos() {
       // Botão de adoção.
       const botao = document.createElement('a');
       botao.className = 'btn';
-      botao.href = 'contato.html';
+      botao.href = '/html/contato.html';
       botao.textContent = 'Quero adotar';
-
       corpo.appendChild(botao);
       card.appendChild(areaFoto);
       card.appendChild(corpo);
