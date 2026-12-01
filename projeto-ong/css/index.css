@@ -173,3 +173,149 @@
 .campo-voluntario:has(#vol-motivacao) {
   grid-column: 1 / -1;
 }
+/* ============================================================
+   RESPONSIVIDADE DA PÁGINA INICIAL
+   ============================================================ */
+
+/* Tablets e telas menores */
+
+@media (max-width: 1000px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding-top: 30px;
+        padding-bottom: 40px;
+    }
+
+    .hero > * {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .hero p {
+        width: 100%;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .arte {
+        width: 250px;
+        height: 250px;
+        flex-shrink: 0;
+        font-size: 100px;
+        padding: 0;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        order: -1;
+    }
+
+    .botoes {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .botoes a {
+        margin: 0;
+    }
+}
+
+/* Celulares */
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding-top: 20px;
+        padding-bottom: 35px;
+        gap: 25px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .hero p {
+        width: 100%;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    /* Círculo roxo */
+
+    .arte {
+        width: 180px;
+        height: 180px;
+        font-size: 85px;
+        border-radius: 50%;
+    }
+
+    /* Botões principais */
+
+    .botoes {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .botoes a {
+        width: 100%;
+        text-align: center;
+        margin: 0;
+    }
+
+    /* Indicadores */
+
+    .stats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        width: 100%;
+        padding: 20px 10px;
+        gap: 8px;
+        margin-bottom: 35px;
+    }
+
+    .stats b {
+        font-size: 30px;
+    }
+
+    .stats span {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    /* Formulário de voluntariado */
+
+    .voluntariado {
+        width: 100%;
+        margin: 40px auto;
+        padding: 0;
+    }
+
+    #form-voluntario {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        padding: 20px;
+    }
+
+    .campo-voluntario {
+        min-width: 0;
+    }
+
+    #form-voluntario button {
+        width: 100%;
+    }
+
+    #form-voluntario input,
+    #form-voluntario select,
+    #form-voluntario textarea {
+        font-size: 16px;
+    }
+}
