@@ -338,3 +338,196 @@ select:focus {
         cursor: not-allowed;
     }
 }
+/* Imagens adaptáveis */
+
+img {
+    max-width: 100%;
+}
+
+/* Tablets */
+
+@media (max-width: 1000px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    nav a {
+        margin-left: 0;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+}
+
+/* Celulares */
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 16px;
+    }
+
+    header {
+        flex-direction: column;
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        gap: 6px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 12px;
+        margin: 0;
+    }
+
+    main {
+        width: 100%;
+        padding: 0 16px 40px;
+    }
+
+    h1 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    h3 {
+        font-size: 19px;
+    }
+
+    p {
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+
+    .pagehead {
+        padding-top: 20px;
+    }
+
+    /* Um cartão por linha */
+
+    .grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .card {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .card .pic {
+        height: 250px;
+    }
+
+    .card .body {
+        padding: 18px;
+    }
+
+    .card .btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .btn {
+        max-width: 100%;
+        padding: 14px 20px;
+        text-align: center;
+    }
+
+    /* Formulários */
+
+    form {
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    input:not([type="checkbox"]):not([type="radio"]),
+    select,
+    textarea {
+        max-width: 100%;
+        min-width: 0;
+        font-size: 16px;
+    }
+
+    .form-linha {
+        flex-direction: column;
+    }
+
+    .campo {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Página de contato */
+
+    .contatos {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* Rodapé */
+
+    footer {
+        padding: 20px 15px;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+}
+
+/* Celulares menores */
+
+@media (max-width: 360px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    .card .pic {
+        height: 220px;
+    }
+}
