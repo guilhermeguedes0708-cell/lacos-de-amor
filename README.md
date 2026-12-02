@@ -61,7 +61,7 @@ Para disponibilizar o projeto na internet, utilizamos o Netlify para hospedar o 
 - **Guilherme Rodrigues Guedes:** back-end, modelagem e integração do banco de dados.
 - **Carlos Daniel da Silva Ferreira:** front-end administrativo, JavaScript e funcionalidades de gerenciamento.
 - **Vinicius Ladini Mendes:** back-end, autenticação, validações, integração e documentação.
-- **Erick Prinzhofer:** front-end das páginas públicas e de login, como colaborador técnico pela disciplina de Desenvolvimento Web.
+- **Erick Prinzhofer:** front-end das páginas públicas e de login.
 
 ## 🎓 Informações acadêmicas
 
